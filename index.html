@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive frontend framework showcase built with Bulma and Bootstrap.">
+    <title>Framework Showcase | Modern Web Design</title>
+
+    <!-- Bulma CSS Framework -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+    <!-- Bootstrap 5 CSS Framework -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar is-white site-navbar" aria-label="Main navigation">
+        <div class="container nav-container">
+            <div class="navbar-brand">
+                <a class="navbar-item brand" href="#home">
+                    <span class="brand-mark">F</span>
+                    <span>Framework<span class="brand-accent">Showcase</span></span>
+                </a>
+
+                <a role="button" class="navbar-burger" aria-label="menu"
+                    aria-expanded="false" data-target="mainNavigation">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+
+            <div id="mainNavigation" class="navbar-menu">
+                <div class="navbar-end">
+                    <a class="navbar-item nav-link" href="#home">Home</a>
+                    <a class="navbar-item nav-link" href="#bulma">Bulma Card</a>
+                    <a class="navbar-item nav-link" href="#bootstrap">Bootstrap Grid</a>
+                    <div class="navbar-item">
+                        <a class="button nav-button" href="#about">Explore Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-glow hero-glow-one"></div>
+            <div class="hero-glow hero-glow-two"></div>
+
+            <div class="container hero-content">
+                <div class="hero-copy">
+                    <span class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        FRONT-END FRAMEWORKS
+                    </span>
+
+                    <h1>
+                        Design smarter.<br>
+                        Build <span class="gradient-text">responsive.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover how modern front-end frameworks make it easier
+                        to create beautiful components and flexible web layouts.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#bulma" class="button primary-button">
+                            Explore Components <span aria-hidden="true">↗</span>
+                        </a>
+                        <a href="#bootstrap" class="text-button">
+                            View Grid Layout
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <strong>02</strong>
+                            <span>Frameworks</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div>
+                            <strong>100%</strong>
+                            <span>Responsive layout</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div>
+                            <strong>01</strong>
+                            <span>Showcase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-label="Illustration of responsive website layouts">
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+
+                    <div class="floating-tag tag-top">HTML + CSS</div>
+                    <div class="floating-tag tag-bottom">Responsive UI</div>
+
+                    <div class="mockup-window">
+                        <div class="mockup-topbar">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="mockup-address">framework.showcase</div>
+                        </div>
+
+                        <div class="mockup-content">
+                            <div class="mockup-heading"></div>
+                            <div class="mockup-subheading"></div>
+
+                            <div class="mockup-cards">
+                                <div class="mockup-card mockup-card-purple">
+                                    <div class="mockup-icon">B</div>
+                                    <div class="mockup-line"></div>
+                                    <div class="mockup-line short"></div>
+                                </div>
+                                <div class="mockup-card mockup-card-orange">
+                                    <div class="mockup-icon">G</div>
+                                    <div class="mockup-line"></div>
+                                    <div class="mockup-line short"></div>
+                                </div>
+                            </div>
+
+                            <div class="mockup-grid">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="intro-section" id="about">
+            <div class="container">
+                <div class="intro-content">
+                    <span class="section-kicker">THE PROJECT</span>
+                    <h2>Two frameworks.<br><span>One flexible experience.</span></h2>
+                    <p>
+                        This showcase demonstrates two popular front-end frameworks.
+                        Bulma is used to build a responsive card component, while
+                        Bootstrap powers a responsive grid layout.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bulma Card Section -->
+        <section class="framework-section bulma-section" id="bulma">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">01 / BULMA FRAMEWORK</span>
+                        <h2>Featured <span>Card Component</span></h2>
+                        <p>A clean, responsive card created using Bulma.</p>
+                    </div>
+                    <span class="framework-pill bulma-pill">BULMA CSS</span>
+                </div>
+
+                <div class="columns is-variable is-6 is-vcentered">
+                    <div class="column is-7">
+                        <div class="card showcase-card">
+                            <div class="card-image">
+                                <figure class="image card-image-wrap">
+                                    <img
+                                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85"
+                                        alt="Laptop displaying a web development workspace"
+                                        loading="lazy">
+                                    <span class="image-badge">FEATURED DESIGN</span>
+                                </figure>
+                            </div>
+
+                            <div class="card-content">
+                                <div class="content">
+                                    <div class="card-meta">
+                                        <span class="meta-dot"></span>
+                                        WEB DEVELOPMENT
+                                        <span class="meta-separator">•</span>
+                                        5 MIN READ
+                                    </div>
+
+                                    <h3 class="title is-3 card-title">
+                                        Creating better digital experiences
+                                    </h3>
+
+                                    <p class="card-description">
+                                        Explore the essentials of modern web design,
+                                        from thoughtful layouts to reusable components
+                                        that make websites easier to use.
+                                    </p>
+
+                                    <div class="card-bottom">
+                                        <div class="author-info">
+                                            <div class="author-avatar">F</div>
+                                            <div>
+                                                <strong>Design Journal</strong>
+                                                <span>Frontend Insights</span>
+                                            </div>
+                                        </div>
+
+                                        <a href="#bootstrap" class="card-link">
+                                            Explore more <span aria-hidden="true">→</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-5">
+                        <div class="feature-notes">
+                            <div class="feature-number">01</div>
+                            <h3>Reusable components</h3>
+                            <p>
+                                Bulma provides ready-made card, image, column and
+                                content classes to help organize page elements.
+                            </p>
+
+                            <div class="feature-divider"></div>
+
+                            <div class="feature-number">02</div>
+                            <h3>Responsive by design</h3>
+                            <p>
+                                Bulma's column system adjusts the layout for
+                                different screen sizes.
+                            </p>
+
+                            <div class="feature-divider"></div>
+
+                            <div class="feature-number">03</div>
+                            <h3>Simple styling</h3>
+                            <p>
+                                Framework classes help create a consistent
+                                interface with less custom CSS.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bootstrap Grid Section -->
+        <section class="framework-section bootstrap-section" id="bootstrap">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-kicker">02 / BOOTSTRAP FRAMEWORK</span>
+                        <h2>Responsive <span>Grid Layout</span></h2>
+                        <p>Explore a flexible three-column layout using Bootstrap.</p>
+                    </div>
+                    <span class="framework-pill bootstrap-pill">BOOTSTRAP 5</span>
+                </div>
+
+                <div class="row g-4 bootstrap-grid">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="grid-card grid-card-one">
+                            <div class="grid-card-image">
+                                <img
+                                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+                                    alt="Person working on a laptop"
+                                    loading="lazy">
+                                <span class="grid-number">01</span>
+                            </div>
+                            <div class="grid-card-content">
+                                <span class="grid-category">DESIGN</span>
+                                <h3>Creative Thinking</h3>
+                                <p>
+                                    Turn ideas into meaningful digital experiences
+                                    through thoughtful design.
+                                </p>
+                                <a href="#about" class="grid-card-link">
+                                    Discover more <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="grid-card grid-card-two">
+                            <div class="grid-card-image">
+                                <img
+                                    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=85"
+                                    alt="Code displayed on a computer screen"
+                                    loading="lazy">
+                                <span class="grid-number">02</span>
+                            </div>
+                            <div class="grid-card-content">
+                                <span class="grid-category">DEVELOPMENT</span>
+                                <h3>Modern Technology</h3>
+                                <p>
+                                    Build structured and maintainable websites
+                                    with modern development tools.
+                                </p>
+                                <a href="#about" class="grid-card-link">
+                                    Discover more <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="grid-card grid-card-three">
+                            <div class="grid-card-image">
+                                <img
+                                    src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=900&q=85"
+                                    alt="Creative graphic design workspace"
+                                    loading="lazy">
+                                <span class="grid-number">03</span>
+                            </div>
+                            <div class="grid-card-content">
+                                <span class="grid-category">EXPERIENCE</span>
+                                <h3>Responsive Design</h3>
+                                <p>
+                                    Create layouts that remain clear and usable
+                                    across phones, tablets and desktops.
+                                </p>
+                                <a href="#about" class="grid-card-link">
+                                    Discover more <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="grid-note">
+                    <span class="note-icon">✦</span>
+                    <p>
+                        <strong>Responsive behaviour:</strong>
+                        One column on mobile, two columns on tablets,
+                        and three columns on larger screens.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Framework Comparison -->
+        <section class="comparison-section">
+            <div class="container">
+                <div class="comparison-heading">
+                    <span class="section-kicker">QUICK OVERVIEW</span>
+                    <h2>What powers this showcase?</h2>
+                </div>
+
+                <div class="columns is-variable is-5 comparison-columns">
+                    <div class="column">
+                        <div class="comparison-card">
+                            <div class="comparison-logo bulma-logo">B</div>
+                            <div>
+                                <h3>Bulma</h3>
+                                <p>Used for the responsive featured card and column layout.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column">
+                        <div class="comparison-card">
+                            <div class="comparison-logo bootstrap-logo">B</div>
+                            <div>
+                                <h3>Bootstrap 5</h3>
+                                <p>Used for the responsive three-column grid system.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="footer-brand" href="#home">
+                <span class="brand-mark">F</span>
+                Framework<span class="brand-accent">Showcase</span>
+            </a>
+            <p>Exploring responsive design with modern front-end frameworks.</p>
+            <span class="footer-credit">Built with HTML, CSS, Bulma & Bootstrap.</span>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Mobile Navigation Script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const burger = document.querySelector(".navbar-burger");
+            const menu = document.querySelector("#mainNavigation");
+
+            if (burger && menu) {
+                burger.addEventListener("click", function () {
+                    burger.classList.toggle("is-active");
+                    menu.classList.toggle("is-active");
+
+                    const expanded = burger.classList.contains("is-active");
+                    burger.setAttribute("aria-expanded", expanded);
+                });
+
+                menu.querySelectorAll("a").forEach(function (link) {
+                    link.addEventListener("click", function () {
+                        burger.classList.remove("is-active");
+                        menu.classList.remove("is-active");
+                        burger.setAttribute("aria-expanded", "false");
+                    });
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
